@@ -4,9 +4,8 @@
 
 int main(void)
 {
-    int num1, num2, num3, num4, suma, resta;
+    int num1, num2, num3, num4, num5, num6, suma, resta, division;
     
-
     p("ingrese un valor: ");
     s("%d", &num1);
     p("ingrese otro valor: ");
@@ -25,5 +24,14 @@ int main(void)
     resta = num3 - num4;
 
     p("%d - %d = %d", num3, num4, resta);
+
+    //Hicimos una division
+    p("\n ingrese un valor para la: ");
+    s("%d", &num5);
+    p("\n ingrese otro valor para la division:");
+    s("%d", &num6);
+
+     p("%d - %d = %d", num5, num6, division);
+
     return 0;
 }
